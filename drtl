@@ -1,2 +1,12 @@
 #!/usr/bin/env bash
-kdiff3 "$MYFPCDIR"/"$MYFPC"rtl/units.1 "$MYFPCDIR"/"$MYFPC"rtl/units.2 2> /dev/null &
+
+# number to compare pass? argument is initial version
+if [ -z "$1" ]
+then
+  a=1
+else
+  a=$1
+fi
+b=$(expr $a + 1)
+
+kdiff3 "$MYFPCDIR"/"$MYFPC"rtl/units.$a "$MYFPCDIR"/"$MYFPC"rtl/units.$b 2> /dev/null &
