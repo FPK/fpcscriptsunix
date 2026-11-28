@@ -95,7 +95,7 @@ make digest TEST_FPC=/path/to/compiler/ppcx64
 make clean TEST_FPC=/path/to/compiler/ppcx64
 ```
 
-Passing `TEST_DELTEMP=1` when calling `make full` deletes test executables after they are tested, this saves significantly disk space.
+Passing `TEST_DELTEMP=1` when calling `make full` deletes test executables after they are tested, to save disk space.
 
 ## Repository Structure
 
@@ -216,3 +216,4 @@ FPC uses its own declarative `Makefile.fpc` files which are converted to GNU Mak
 - `make all` and the test suite rebuild/use `compiler/ppcx64` and `rtl/units`, so do not run other builds in the same tree in parallel
 - The test suite's whole program optimization support (`%wpoparas`, `%wpopasses`) only recompiles the test program between the passes, not the RTL.
 - Keep track of the changes in a topic-related mark down file.
+- Don't push without explicitily instructed, changes will be reviewed before they are pushed.
