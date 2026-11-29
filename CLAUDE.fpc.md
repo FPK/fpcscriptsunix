@@ -199,6 +199,8 @@ Tests are `.pp` files named `t*.pp`. Directives go in comments at the top:
 
 A successful test returns exit code 0. Use `halt(1)` (or any nonzero) to signal failure.
 
+Keep an eye on disc space when running the testsuite.
+
 ## Makefile.fpc Format
 
 FPC uses its own declarative `Makefile.fpc` files which are converted to GNU Makefiles via the `fpcmake` tool. Each directory with buildable sources has a `Makefile.fpc` that declares targets, dependencies, compiler options, and custom rules. The generated `Makefile` should not be edited directly.
