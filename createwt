@@ -10,8 +10,9 @@ git checkout main
 git pull
 git worktree add ../$1
 cd ../$1
+ln -s $HOME/bin/CLAUDE.fpc.md CLAUDE.md
+ln -s $HOME/bin/CLAUDE.fpc.md GEMINI.md
 mkdir .claude
-cp $HOME/bin/CLAUDE.fpc.md CLAUDE.md
-cp $HOME/bin/CLAUDE_settings.fpc.json .claude/settings.json
+ln -s $HOME/bin/CLAUDE_settings.fpc.json .claude/settings.json
 . $HOME/fpc$1
 echo Successfully created and prepared work tree fpc$1
