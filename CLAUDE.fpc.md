@@ -210,11 +210,12 @@ FPC uses its own declarative `Makefile.fpc` files which are converted to GNU Mak
 - use { ... } styled comments
 
 ## Additional notes
-- Try to keep changes small and reuse exiting code and helpers
+- Try to keep changes small and reuse exiting code and helpers.
+- Always prefer maintainability over other gains.
 - Make commit messages similiar to those already existing
 - Keep track of the changes in a topic-related mark down file.
 - Don't push without explicitily instructed, changes will be reviewed before they are pushed.
-- Try to keep the number of test files low, if possible, extend an existing test
+- Try to keep the number of test files low, if possible, extend an existing test.
 - When testing compilation of a single file, pass the path of all relevant unit files (ppu files).
 - When `make cycle` fails with a runtime error in `ppc2` or `ppc3` (rather than a compiler diagnostic), the bug is in the *generated code* from the previous stage. Focus on code generation and parameter-handling logic rather than parsing or semantic analysis.
 - After changing `compiler/msg/errore.msg`, run `make msg` in `compiler/` (`msgidx.inc`/`msgtxt.inc` are generated and git-ignored) and update the "... is the last used one" comment of the message group.
