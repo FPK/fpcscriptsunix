@@ -11,7 +11,8 @@ git pull
 git worktree add ../$1
 cd ../$1
 ln -s $HOME/bin/CLAUDE.fpc.md CLAUDE.md
-ln -s $HOME/bin/CLAUDE.fpc.md GEMINI.md
+ln -s $HOME/bin/GEMINI.fpc.md GEMINI.md
+ln -s $HOME/bin/AGENTS.fpc.md AGENTS.md
 mkdir .claude
 ln -s $HOME/bin/CLAUDE_settings.fpc.json .claude/settings.json
 . $HOME/fpc$1
